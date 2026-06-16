@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy==2.0.30
+pymysql
+cryptography
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+sentence-transformers
+faiss-cpu
+numpy
+pydantic
+pydantic-settings
+python-dotenv
+aiofiles
